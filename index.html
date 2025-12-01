@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <!-- Google Tag Manager -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-XXXXXXX");
+    </script>
+
+    <!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toko Besi Sukses - Supplier Besi & Baja Terpercaya</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        font-size: 16px;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        overflow-x: hidden;
+      }
+
+      /* Header */
+      header {
+        background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+        color: white;
+        padding: 1rem 0;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+
+      .header-content {
+        max-width: 90%;
+        margin: 0 auto;
+        padding: 0 2%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+
+      .logo h1 {
+        font-size: clamp(1.2rem, 3vw, 1.8rem);
+        color: #ffd700;
+      }
+
+      .logo p {
+        font-size: clamp(0.7rem, 2vw, 0.9rem);
+        color: #ddd;
+      }
+
+      /* Navigation */
+      nav ul {
+        list-style: none;
+        display: flex;
+        gap: clamp(1rem, 3vw, 2rem);
+        flex-wrap: wrap;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: clamp(0.9rem, 2vw, 1rem);
+        transition: color 0.3s;
+      }
+
+      nav a:hover {
+        color: #ffd700;
+      }
+
+      /* Hero Section */
+      .hero {
+        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+          url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23455a64" width="1200" height="600"/><path fill="%23546e7a" d="M0 300L50 320L100 280L150 340L200 300L250 360L300 320L350 380L400 340L450 400L500 360L550 420L600 380L650 440L700 400L750 460L800 420L850 480L900 440L950 500L1000 460L1050 520L1100 480L1150 540L1200 500V600H0Z"/></svg>');
+        background-size: cover;
+        background-position: center;
+        color: white;
+        text-align: center;
+        padding: clamp(60px, 15vw, 120px) 5%;
+      }
+
+      .hero h2 {
+        font-size: clamp(1.8rem, 5vw, 3rem);
+        margin-bottom: 1rem;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+      }
+
+      .hero p {
+        font-size: clamp(1rem, 2.5vw, 1.3rem);
+        margin-bottom: 2rem;
+        max-width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .cta-button {
+        display: inline-block;
+        background: #ffd700;
+        color: #1a1a2e;
+        padding: clamp(12px, 2vw, 15px) clamp(25px, 5vw, 40px);
+        font-size: clamp(0.9rem, 2vw, 1.1rem);
+        font-weight: bold;
+        text-decoration: none;
+        border-radius: 50px;
+        transition: all 0.3s;
+        box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+      }
+
+      .cta-button:hover {
+        background: #ffed4e;
+        transform: translateY(-3px);
+        box-shadow: 0 6px 20px rgba(255, 215, 0, 0.5);
+      }
+
+      /* Section Styles */
+      section {
+        padding: clamp(40px, 8vw, 60px) 5%;
+        max-width: 1400px;
+        margin: 0 auto;
+        width: 100%;
+      }
+
+      section h2 {
+        text-align: center;
+        font-size: clamp(1.8rem, 4vw, 2.5rem);
+        margin-bottom: clamp(2rem, 5vw, 3rem);
+        color: #1a1a2e;
+      }
+
+      /* Featured Products */
+      .products-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+        gap: clamp(1.5rem, 3vw, 2rem);
+      }
+
+      .product-card {
+        background: white;
+        border-radius: 10px;
+        padding: clamp(15px, 3vw, 20px);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s, box-shadow 0.3s;
+        text-align: center;
+      }
+
+      .product-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+      }
+
+      .product-icon {
+        font-size: clamp(2.5rem, 6vw, 4rem);
+        margin-bottom: 1rem;
+      }
+
+      .product-card h3 {
+        color: #16213e;
+        margin-bottom: 0.5rem;
+        font-size: clamp(1rem, 2.5vw, 1.3rem);
+      }
+
+      .product-card p {
+        color: #666;
+        margin-bottom: 1rem;
+        font-size: clamp(0.85rem, 2vw, 1rem);
+      }
+
+      .product-price {
+        color: #ffd700;
+        font-size: clamp(1rem, 2.5vw, 1.3rem);
+        font-weight: bold;
+      }
+
+      /* Benefits */
+      .benefits {
+        background: #f8f9fa;
+      }
+
+      .benefits-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+        gap: clamp(1.5rem, 3vw, 2rem);
+      }
+
+      .benefit-item {
+        text-align: center;
+        padding: clamp(15px, 3vw, 20px);
+      }
+
+      .benefit-icon {
+        font-size: clamp(2rem, 5vw, 3rem);
+        margin-bottom: 1rem;
+      }
+
+      .benefit-item h3 {
+        color: #16213e;
+        margin-bottom: 0.5rem;
+        font-size: clamp(1rem, 2.5vw, 1.2rem);
+      }
+
+      .benefit-item p {
+        font-size: clamp(0.85rem, 2vw, 1rem);
+      }
+
+      /* Testimonials */
+      .testimonials-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+        gap: clamp(1.5rem, 3vw, 2rem);
+      }
+
+      .testimonial-card {
+        background: white;
+        padding: clamp(20px, 4vw, 30px);
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        position: relative;
+      }
+
+      .testimonial-card::before {
+        content: '"';
+        font-size: clamp(3rem, 7vw, 5rem);
+        color: #ffd700;
+        position: absolute;
+        top: -10px;
+        left: 20px;
+        opacity: 0.3;
+      }
+
+      .testimonial-text {
+        margin-bottom: 1rem;
+        color: #555;
+        font-style: italic;
+        font-size: clamp(0.85rem, 2vw, 1rem);
+      }
+
+      .testimonial-author {
+        font-weight: bold;
+        color: #16213e;
+        font-size: clamp(0.9rem, 2vw, 1rem);
+      }
+
+      .testimonial-role {
+        color: #888;
+        font-size: clamp(0.8rem, 1.8vw, 0.9rem);
+      }
+
+      /* How to Order */
+      .order-steps {
+        background: #f8f9fa;
+      }
+
+      .steps-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+        gap: clamp(1.5rem, 3vw, 2rem);
+        margin-top: 2rem;
+      }
+
+      .step {
+        text-align: center;
+        padding: clamp(15px, 3vw, 20px);
+      }
+
+      .step-number {
+        background: #ffd700;
+        color: #1a1a2e;
+        width: clamp(50px, 10vw, 60px);
+        height: clamp(50px, 10vw, 60px);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: clamp(1.5rem, 3vw, 2rem);
+        font-weight: bold;
+        margin: 0 auto 1rem;
+      }
+
+      .step h3 {
+        color: #16213e;
+        margin-bottom: 0.5rem;
+        font-size: clamp(0.95rem, 2.2vw, 1.1rem);
+      }
+
+      .step p {
+        font-size: clamp(0.85rem, 2vw, 1rem);
+      }
+
+      /* Social Proof */
+      .social-proof {
+        background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+        color: white;
+        text-align: center;
+      }
+
+      .social-proof h2 {
+        color: white;
+      }
+
+      .social-proof p {
+        font-size: clamp(0.9rem, 2vw, 1.1rem);
+      }
+
+      .social-links {
+        display: flex;
+        justify-content: center;
+        gap: clamp(1rem, 3vw, 2rem);
+        flex-wrap: wrap;
+        margin-top: 2rem;
+      }
+
+      .social-link {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        background: rgba(255, 255, 255, 0.1);
+        padding: clamp(12px, 2vw, 15px) clamp(20px, 4vw, 30px);
+        border-radius: 50px;
+        text-decoration: none;
+        color: white;
+        transition: all 0.3s;
+        backdrop-filter: blur(10px);
+        font-size: clamp(0.85rem, 2vw, 1rem);
+      }
+
+      .product-img {
+        width: 240px;
+        height: 240px;
+        object-fit: cover;
+        border-radius: 8px;
+      }
+
+      .social-link:hover {
+        background: rgba(255, 215, 0, 0.2);
+        transform: translateY(-5px);
+      }
+
+      .social-icon {
+        font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+      }
+
+      /* Footer */
+      footer {
+        background: #1a1a2e;
+        color: white;
+        text-align: center;
+        padding: 2rem 5%;
+        font-size: clamp(0.85rem, 2vw, 1rem);
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .header-content {
+          justify-content: center;
+          text-align: center;
+        }
+
+        nav {
+          width: 100%;
+          margin-top: 1rem;
+        }
+
+        nav ul {
+          justify-content: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="header-content">
+        <div class="logo">
+          <h1><img src="Gambar/Logo.png" width="30px" /> Toko Besi Sukses</h1>
+          <p>Toko Besi Terpercaya</p>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#products">Produk</a></li>
+            <li><a href="#testimonials">Testimoni</a></li>
+            <li><a href="#contact">Kontak</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <h2>Supplier Besi & Baja Berkualitas</h2>
+      <p>
+        Melayani kebutuhan konstruksi, industri, dan proyek bangunan dengan
+        harga kompetitif dan kualitas terjamin
+      </p>
+      <a href="#contact" class="cta-button">Hubungi Kami Sekarang</a>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="products">
+      <h2>Produk Unggulan Kami</h2>
+      <div class="products-grid">
+        <div class="product-card">
+          <img
+            src="Gambar/Besi Beton.webp"
+            alt="Besi Beton"
+            class="product-img"
+          />
+          <h3>Besi Beton</h3>
+          <p>Besi beton SNI berbagai ukuran untuk konstruksi bangunan</p>
+          <p class="product-price">Mulai Rp 12.500/kg</p>
+        </div>
+        <div class="product-card">
+          <img
+            src="Gambar/Besi  Hollow.webp"
+            alt="Besi Hollow"
+            class="product-img"
+          />
+          <h3>Besi Hollow</h3>
+          <p>Hollow galvanis & hitam untuk rangka dan pagar</p>
+          <p class="product-price">Mulai Rp 18.000/kg</p>
+        </div>
+        <div class="product-card">
+          <img
+            src="Gambar/Plat Besi.webp"
+            alt="Plat Besi"
+            class="product-img"
+          />
+          <h3>Plat Besi</h3>
+          <p>Plat besi berbagai ketebalan untuk kebutuhan industri</p>
+          <p class="product-price">Mulai Rp 15.000/kg</p>
+        </div>
+        <div class="product-card">
+          <img src="Gambar/Besi Siku.jpg" alt="Besi Siku" class="product-img" />
+          <h3>Besi Siku</h3>
+          <p>Besi siku untuk konstruksi dan fabrikasi</p>
+          <p class="product-price">Mulai Rp 14.500/kg</p>
+        </div>
+        <div class="product-card">
+          <img src="Gambar/Besi CNP.jpeg" alt="Besi CNP" class="product-img" />
+          <h3>Besi CNP</h3>
+          <p>Canal C & H untuk rangka atap dan struktur</p>
+          <p class="product-price">Mulai Rp 16.500/kg</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits">
+      <h2>Mengapa Pilih Kami?</h2>
+      <div class="benefits-grid">
+        <div class="benefit-item">
+          <div class="benefit-icon">✅</div>
+          <h3>Kualitas Terjamin</h3>
+          <p>
+            Semua produk kami bersertifikat SNI dan memenuhi standar nasional
+          </p>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">💰</div>
+          <h3>Harga Kompetitif</h3>
+          <p>Harga terbaik dengan sistem pembayaran yang fleksibel</p>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">🚚</div>
+          <h3>Pengiriman Cepat</h3>
+          <p>Layanan antar ke seluruh wilayah Medan dan sekitarnya</p>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">🎯</div>
+          <h3>Stok Lengkap</h3>
+          <p>Berbagai jenis dan ukuran besi tersedia ready stock</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials">
+      <h2>Testimoni Pelanggan</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <p class="testimonial-text">
+            Sudah langganan 5 tahun, kualitas besi bagus dan harga terjangkau.
+            Pelayanan juga ramah dan pengiriman tepat waktu!
+          </p>
+          <p class="testimonial-author">Budi Santoso</p>
+          <p class="testimonial-role">Kontraktor, PT Karya Konstruksi</p>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-text">
+            Toko besi terpercaya di Medan. Stok lengkap dan selalu ready. Sangat
+            membantu untuk kebutuhan proyek mendadak.
+          </p>
+          <p class="testimonial-author">Siti Rahma</p>
+          <p class="testimonial-role">Developer Properti</p>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-text">
+            Harga kompetitif, kualitas terjamin SNI. Rekomendasi banget buat
+            yang cari supplier besi beton untuk proyek besar!
+          </p>
+          <p class="testimonial-author">Ahmad Wijaya</p>
+          <p class="testimonial-role">Owner Toko Bangunan</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to Order -->
+    <section class="order-steps">
+      <h2>Cara Pemesanan</h2>
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3>Hubungi Kami</h3>
+          <p>Kontak via WhatsApp, telepon, atau datang langsung</p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3>Konsultasi</h3>
+          <p>Diskusi kebutuhan dan dapatkan penawaran terbaik</p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3>Konfirmasi</h3>
+          <p>Setujui harga dan jadwal pengiriman</p>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <h3>Pembayaran</h3>
+          <p>Bayar via transfer atau tunai</p>
+        </div>
+        <div class="step">
+          <div class="step-number">5</div>
+          <h3>Terima Pesanan</h3>
+          <p>Barang diantar ke lokasi Anda</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="social-proof" id="contact">
+      <h2>Hubungi Kami</h2>
+      <p>
+        Kami siap melayani kebutuhan besi & baja Anda melalui berbagai channel
+      </p>
+      <div class="social-links">
+        <a href="https://wa.me/6289612792148" class="social-link"
+          ><img src="Gambar/whatsapp.png" width="24" /> WhatsApp:
+          0812-3456-7890</a
+        >
+        <a href="tel:+6289612792148" class="social-link"
+          ><img src="Gambar/telepon.png" width="24" /> Telepon: (061) 123-456</a
+        >
+        <a
+          href="https://www.instagram.com/tokobesisuksesmedan/"
+          class="social-link"
+          ><img src="Gambar/instagram.png" width="24" /> Instagram:
+          @tokobesi_sukses</a
+        >
+        <a href="https://shopee.co.id/tokobesi_sukses" class="social-link"
+          ><img src="Gambar/Shopee.png" width="24" /> Shopee: Toko Besi
+          Sukses</a
+        >
+        <a href="https://tokopedia.com/tokobesi-sukses" class="social-link"
+          ><img src="Gambar/tokopedia.png" width="24" /> Tokopedia: Toko Besi
+          Sukses</a
+        >
+        <a href="https://www.tiktok.com/@toko.besi.sukses" class="social-link"
+          ><img
+            src="https://upload.wikimedia.org/wikipedia/en/a/a9/TikTok_logo.svg"
+            width="24"
+          />
+          TikTok: @tokobesi_sukses</a
+        >
+        <a href="mailto:suksesbesi01@gmail.com" class="social-link"
+          ><img
+            src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Mail_%28iOS%29.svg"
+            width="24"
+          />
+          Email: suksesbesi01@gmail.con</a
+        >
+        <a
+          href="https://www.youtube.com/@TokoBesiSuksesMDN"
+          class="social-link"
+        >
+          <img src="Gambar/youtube.png" width="24" />
+          YouTube: Toko Besi Sukses
+        </a>
+      </div>
+      <p style="margin-top: 2rem">
+        📍 Jl. Industri Raya No. 123, Medan - Sumatera Utara
+      </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2024 Toko Besi Sukses. All Rights Reserved.</p>
+      <p>Melayani dengan Integritas, Membangun dengan Kualitas</p>
+    </footer>
+  </body>
+</html>
